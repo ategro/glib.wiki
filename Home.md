@@ -3,7 +3,7 @@
 ## Алгоритмы на графах: обход в ширину, обход в глубину и алгоритм Дейкстры.
 
 ### BFS
-void bfs(const vector> & graph, const int start, vector & used, vector & distance, vector & parent )
+`void bfs(const vector> & graph, const int start, vector & used, vector & distance, vector & parent)`
 
 _**example:**_<br /> 
 * `include "bfs.hpp"`
@@ -18,7 +18,7 @@ _**example:**_<br />
 * `bfs(graph, start, used, distance, parent);`
 
 ### DFS
-int dfs(const vector> & graph, const int start, vector & color, vector & time_in, vector & time_out, int start_time = 0 )
+`int dfs(const vector> & graph, const int start, vector & color, vector & time_in, vector & time_out, int start_time = 0)`
 
 _**example:**_
 * `include "dfs.hpp"`
@@ -33,11 +33,11 @@ _**example:**_
 * `dfs(graph, start, color, time_in, time_out);`
 
 ### Dijkstra
-void dijkstra(const vector>> & graph, const int start, vector & used, vector & distance, vector & parent)
+`void dijkstra(const vector>> & graph, const int start, vector & used, vector & distance, vector & parent)`
 
 _**example:**_
-* 'include "dijkstra.hpp"'
-* '//...'
+* `include "dijkstra.hpp"`
+* `//...`
 * `vector<vector<pair<int, int>>> graph(3);`
 * `graph[0].push_back({1, 5});`
 * `int start = 0;`
